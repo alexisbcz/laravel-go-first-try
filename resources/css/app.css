@@ -127,6 +127,27 @@
     * {
         @apply border-border outline-ring/50;
     }
+    :where(
+        button,
+        select,
+        summary,
+        input[type='button'],
+        input[type='submit'],
+        input[type='reset'],
+        input[type='checkbox'],
+        input[type='radio'],
+        [role='button'],
+        [role='checkbox'],
+        [role='radio'],
+        [role='switch'],
+        [role='tab'],
+        [role='menuitem'],
+        [role='menuitemcheckbox'],
+        [role='menuitemradio'],
+        [role='option']
+    ):not(:disabled, [aria-disabled='true'], [data-disabled]) {
+        cursor: pointer;
+    }
     body {
         @apply bg-background text-foreground;
     }
