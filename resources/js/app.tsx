@@ -6,6 +6,6 @@ void createInertiaApp({
     serverHead: true,
     withApp: (app) => <TooltipProvider>{app}</TooltipProvider>,
     progress: {
-        color: '#F53003',
+        color: '#FFB901',
     },
 });
